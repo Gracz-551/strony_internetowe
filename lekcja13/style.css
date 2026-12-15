@@ -1,0 +1,82 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  margin: 40px;
+}
+
+table { margin: 20px auto; border-collapse: collapse; }
+th, td { border: 1px solid #333; padding: 8px 16px; }
+
+th { background-color: #f0a030; color: white; }
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.Zwykła td {background: #e0e0e0; ;}
+.Rzadka td {background: #160254; color: white;}
+.Epicka td {background: #ffd700 ;}
+/* LEGENDARNA */
+.Legendarna td {
+    background: linear-gradient(
+        120deg,
+        #00d9ff,
+        #7df9ff,
+        #ffffff,
+        #00d9ff,
+        #7df9ff
+    );
+    background-size: 300% 300%;
+    animation: legendaryGlow 3s ease infinite;
+    font-weight: bold;
+    color: #003344;
+    text-shadow: 0 0 5px white;
+}
+
+/* MITYCZNA */
+.Mityczna td {
+    background: linear-gradient(
+        120deg,
+        #8a008a,
+        #cc2eaa,
+        #ffb6f2,
+        #ffffff,
+        #cc2eaa
+    );
+    background-size: 300% 300%;
+    animation: mythicalGlow 2s ease infinite;
+    font-weight: bold;
+    color: white;
+    text-shadow: 0 0 5px white, 0 0 10px #ff00ff;
+}
+
+/* ANIMACJA LEGENDARNA */
+@keyframes legendaryGlow {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* ANIMACJA MITYCZNA */
+@keyframes mythicalGlow {
+    0% {
+        background-position: 0% 50%;
+        box-shadow: inset 0 0 5px #fff;
+    }
+    50% {
+        background-position: 100% 50%;
+        box-shadow: inset 0 0 15px #fff, 0 0 10px #ff00ff;
+    }
+    100% {
+        background-position: 0% 50%;
+        box-shadow: inset 0 0 5px #fff;
+    }
+}
